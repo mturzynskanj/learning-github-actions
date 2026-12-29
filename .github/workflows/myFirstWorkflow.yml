@@ -18,6 +18,6 @@ jobs:
         run: hostname
       - name: Running multiple commands
         run: |
-          echo 'Hi from Maria'
-          echo 'Current time is `date`'
+          echo "Hi from Maria"
+          echo "Current time is `date`"
         
