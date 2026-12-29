@@ -1,3 +1,12 @@
 name: my-first-workflow
 # to get triggered on every push
 on: push
+jobs:
+  job1:
+    name: JOB1
+    runs-on: ubuntu-latest
+    steps:
+      - name:  Running single command in job1
+        run:  echo 'Hi this is my first github workflow'
+      - name: Checking  OS Release for Github Hosted Runner
+        run: cat /etc/os-release
