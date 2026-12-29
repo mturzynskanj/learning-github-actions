@@ -1,0 +1,17 @@
+name: three-systems
+on: push
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - run: uname -a
+  mac:
+    runs-on: macos-latest
+    steps:
+      - run: sw_vers
+  windows:
+    runs-on: windows-latest
+    steps:
+      - run: systeminfo
+        
+         
