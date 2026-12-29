@@ -1,6 +1,6 @@
 name: workflow-with-predefined-action
 on: 
-  push
+  workflow_dispatch: 
 jobs:
   job1:
     name: JOB1
