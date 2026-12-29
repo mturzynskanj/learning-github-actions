@@ -1,6 +1,7 @@
 name: my-first-workflow
 # to get triggered on every push
-on: workflow_dispatch
+on: 
+  workflow_dispatch
 jobs:
   job1:
     name: JOB1
